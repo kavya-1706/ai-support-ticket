@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "question": "What should I do if my debit card is lost?",
+    "answer": "Block your card immediately using mobile banking or contact customer support.",
+    "source": "Sample FAQ"
+  },
+  {
+    "id": 2,
+    "question": "Why was my card payment declined?",
+    "answer": "A payment may be declined because of insufficient funds, incorrect card details, or card restrictions.",
+    "source": "Sample FAQ"
+  },
+  {
+    "id": 3,
+    "question": "How can I reset my online banking password?",
+    "answer": "Use the forgot password option on the bank's online banking login page and follow the verification steps.",
+    "source": "Sample FAQ"
+  }
+]
