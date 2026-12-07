@@ -3,4 +3,11 @@ joblib
 pandas
 scikit-learn==1.5.1
 datasets
+scrapy
 vaderSentiment
+langchain-core
+langchain-huggingface
+langchain-ollama
+sentence-transformers
+streamlit
+requests
