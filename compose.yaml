@@ -1,0 +1,31 @@
+services:
+  api:
+    build: .
+    ports:
+      - "5000:5000"
+    environment:
+      OLLAMA_BASE_URL: http://host.docker.internal:11434
+      HF_HOME: /app/huggingface_cache
+    volumes:
+      - ./alert_data:/app/alert_data
+      - huggingface_cache:/app/huggingface_cache
+
+  frontend:
+    build: .
+    command:
+      - python
+      - -m
+      - streamlit
+      - run
+      - streamlit_app.py
+      - --server.address=0.0.0.0
+      - --server.port=8501
+    ports:
+      - "8501:8501"
+    environment:
+      SUPPORT_API_URL: http://api:5000/assist
+    depends_on:
+      - api
+
+volumes:
+  huggingface_cache:
